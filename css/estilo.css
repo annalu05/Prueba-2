@@ -1,0 +1,114 @@
+body{
+   
+}
+.colores{
+    color: #2487ce;
+    color: #124265;
+}
+
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.textomediano{
+    font-weight: 20px;
+    color: #124265;
+    font-style: bold;
+}
+
+.azuloscuro{
+    color: #124265;
+}
+
+.azulclaro{
+    color: #2487ce;
+}
+
+.gris{
+    color: gray;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url('../img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.padding10{
+    padding-bottom: 10px ;
+}
+
+#about_us{
+    padding-top: 50px;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+.iconotitulo{
+    font-size: 20px;
+    color: #2487ce;
+    padding-right: 10px;
+}
+
+.icon{
+    font-size: 40px;
+    color: #2487ce;
+}
+
+.icon2{
+    font-size: 40px;
+    color: white;
+}
+
+.fs12{
+    font-size: 12px;
+}
+
+#clientes{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-color: #ececec;
+}
+
+.img{
+    height: 40px;
+    width: auto;
+}
+
+.pim{
+    padding-left: 70px;
+}
+
+#call_to_action{
+    background-color: #2487ce;
+    color: white;
+    padding-top: 70px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+#contacto{
+    padding-top: 50px;
+    text-align: center;
+}
+
+.contact{
+    text-align: left !important;
+}
+
+.margen{
+    padding-left: 20px;
+}
+
+#piedepagina{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
